@@ -38,6 +38,8 @@ Every start runs a fixed sequence of stages. Each stage's duration is written to
 
 ## Logs
 
+![HUD status log](https://raw.githubusercontent.com/wiki/miagton/DroneController_Docs/images/hud-logs.png)
+
 **HUD status log.** Click the log pill at the top left of the HUD to open the **STATUS LOG** panel. The pill highlights the latest warning or worse. The panel contains:
 
 - the flight controller's STATUSTEXT messages, and app warnings from the app itself and GStreamer;

@@ -42,6 +42,8 @@ means the number is stale, not live.
 
 ## Check the link
 
+![Link details popup](https://raw.githubusercontent.com/wiki/miagton/DroneController_Docs/images/hud-link.png)
+
 The LINK block turns green, amber or red with the link. Green **CONNECTED** can also be amber or red when the
 measured link quality is Fair or Poor. **DEGRADED · Ns** counts down the seconds before the app treats the
 link as lost; while degraded you can still drive.
@@ -55,12 +57,16 @@ is on purpose, they cannot work without a link.
 
 ## Read the status log
 
+![Status log](https://raw.githubusercontent.com/wiki/miagton/DroneController_Docs/images/hud-logs.png)
+
 Click the status pill at the far left. The log lists messages with time, level and source. Use the level
 filter (default **NOTICE+**; **All (Все)** shows everything), **CLEAR (ОЧИСТИТИ)** to empty the list and × to
 close. The **BRIDGE (МІСТ)** checkbox adds the flight-controller bridge's own log lines; leave it off unless an
 engineer asks for them.
 
 ## Right control panel
+
+![Right control panel](https://raw.githubusercontent.com/wiki/miagton/DroneController_Docs/images/hud-panels.png)
 
 Open it with the arrow at the right end of the top bar.
 
@@ -99,6 +105,8 @@ again asks you to confirm **Reset odometer (Скинути одометр)** wit
 counting from map GPS even without a flight-controller link.
 
 ## Motors panel
+
+![ESC / wheels panel](https://raw.githubusercontent.com/wiki/miagton/DroneController_Docs/images/hud-motors.png)
 
 **MOTORS (МОТОРИ)** opens **ESC / WHEELS**: voltage, current, mAh, rpm and temperature for each ESC, and a
 summary such as **ALL NOMINAL · 4 ESC (УСЕ В НОРМІ)** or **NO ESC TELEMETRY (НЕМАЄ ТЕЛЕМЕТРІЇ ESC)**. Click

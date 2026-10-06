@@ -7,6 +7,8 @@
 Start here when something does not work. Find the symptom, try the steps in order, and only then call an
 admin. Two tools help with almost everything: the **status log** and **Fix app state**.
 
+![HUD with the status log open](https://raw.githubusercontent.com/wiki/miagton/DroneController_Docs/images/hud-logs.png)
+
 ## The status log
 
 The small button at the top left of the HUD (labelled **CLICK / To see Logs** in the screenshot) opens the
