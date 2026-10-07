@@ -106,7 +106,7 @@ Applying drops that adapter for a few seconds. Leave the gateway empty on a came
 | Setting | What it does | Default / range |
 |---|---|---|
 | **Admin subnets (Адмін-підмережі)** | Extra networks reached only through a tunnel or router, for example `10.10.0.0/24`. Swept by TCP only. The selected WireGuard tunnel's AllowedIPs are listed automatically and swept while the tunnel is up. | None |
-| **Ports checked on every host (Порти, що перевіряються на кожному хосту)** | Add custom RTSP ports, for example `5736`. Ports used by stream URLs are also checked. | 80, 443, 554, 8554 and 9200 always |
+| **Ports checked on every host (Порти, що перевіряються на кожному хосту)** | Add custom RTSP ports, for example `10554`. Ports used by stream URLs are also checked. | 80, 443, 554, 8554 and 9200 always |
 | **Adapters (Адаптери)** | Per-adapter switch for ONVIF discovery and sweeps. WireGuard cannot be switched on: multicast does not cross the tunnel. | Ethernet on, Wi-Fi off |
 | **Check known devices every (Перевіряти відомі пристрої кожні)** | Background re-check of known devices. | 15 s; 5–300 s |
 | **Rediscover on app start (Повторне виявлення під час запуску)** | Quick discovery at start. | On |
